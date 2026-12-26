@@ -1,0 +1,148 @@
+<!DOCTYPE html><html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | দেশবার্তা ২৪</title><style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #092b50, #087a42);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #087a42;
+    margin-bottom: 5px;
+}
+
+.logo span {
+    color: #e52222;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #092b50;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #087a42;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #087a42;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #065c32;
+}
+
+.links {
+    margin-top: 20px;
+    line-height: 2;
+}
+
+.links a {
+    color: #087a42;
+    text-decoration: none;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 15px;
+    color: #092b50;
+    text-decoration: none;
+}
+
+footer {
+    margin-top: 25px;
+    color: #777;
+    font-size: 12px;
+}
+</style></head><body><div class="login-box"><div class="logo">দেশবার্তা <span>২৪</span></div>
+<p class="subtitle">সত্যের সন্ধানে, সংবাদের সঙ্গে।</p>
+
+<h2>লগইন করুন</h2>
+
+<form onsubmit="event.preventDefault(); alert('এটি শুধু ডেমো লগইন।');">
+
+    <div class="input-group">
+        <label for="email">ইমেইল ঠিকানা</label>
+        <input type="email" id="email" placeholder="আপনার ইমেইল লিখুন" required>
+    </div>
+
+    <div class="input-group">
+        <label for="password">পাসওয়ার্ড</label>
+        <input type="password" id="password" placeholder="আপনার পাসওয়ার্ড লিখুন" required>
+    </div>
+
+    <button type="submit">লগইন</button>
+
+</form>
+
+<div class="links">
+    <a href="#">পাসওয়ার্ড ভুলে গেছেন?</a>
+    <br>
+    <a href="register.html">নতুন অ্যাকাউন্ট তৈরি করুন</a>
+</div>
+
+<a class="back" href="index.html">← হোম পেজে ফিরে যান</a>
+
+<footer>
+    © 2026 Deshbarta 24. All Rights Reserved.
+</footer>
+
+</div></body>
+</html>
