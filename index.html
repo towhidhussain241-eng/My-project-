@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="দেশবার্তা ২৪ — সত্যের সন্ধানে, সংবাদের সঙ্গে।">
+  <title>দেশবার্তা ২৪ | Deshbarta 24</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner">
+    <span id="today"></span><span data-i18n="tagline">সত্যের সন্ধানে, সংবাদের সঙ্গে।</span>
+  </div></div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="index.html"><span class="brand-mark">দে</span><span><strong>দেশবার্তা <b>২৪</b></strong><small>DESHBARTA 24</small></span></a>
+      <div class="header-actions">
+        <button class="lang-btn" id="langToggle" type="button">English</button>
+      </div>
+    </div>
+    <nav class="nav"><div class="container nav-inner" id="navCategories">
+      <a href="#" class="active" data-category="all" data-i18n="home">প্রচ্ছদ</a>
+      <a href="#" data-category="জাতীয়" data-en-category="National" data-i18n="national">জাতীয়</a>
+      <a href="#" data-category="আন্তর্জাতিক" data-en-category="International" data-i18n="international">আন্তর্জাতিক</a>
+      <a href="#" data-category="রাজনীতি" data-en-category="Politics" data-i18n="politics">রাজনীতি</a>
+      <a href="#" data-category="খেলাধুলা" data-en-category="Sports" data-i18n="sports">খেলাধুলা</a>
+      <a href="#" data-category="প্রযুক্তি" data-en-category="Technology" data-i18n="technology">প্রযুক্তি</a>
+      <a href="#" data-category="শিক্ষা" data-en-category="Education" data-i18n="education">শিক্ষা</a>
+      <a href="#" data-category="বিনোদন" data-en-category="Entertainment" data-i18n="entertainment">বিনোদন</a>
+    </div></nav>
+  </header>
+
+  <main class="container">
+    <div class="breaking"><span class="breaking-label" data-i18n="breaking">ব্রেকিং নিউজ</span><div class="ticker" id="ticker">দেশবার্তা ২৪-এ আপনাকে স্বাগতম।</div></div>
+    <section class="welcome">
+      <div><p class="eyebrow" data-i18n="latest">সর্বশেষ সংবাদ</p><h1 data-i18n="headline">দেশ ও বিশ্বের খবর, এক ঠিকানায়</h1><p data-i18n="intro">নির্ভরযোগ্য তথ্য, গুরুত্বপূর্ণ খবর এবং সময়োপযোগী প্রতিবেদন।</p></div>
+      <div class="search-box"><input id="searchInput" type="search" placeholder="সংবাদ খুঁজুন..." aria-label="Search news"><button id="searchBtn" data-i18n="search">খুঁজুন</button></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><h2 data-i18n="topStories">প্রধান সংবাদ</h2><span class="section-line"></span></div>
+      <div id="featured" class="featured-grid"></div>
+    </section>
+    <section class="section">
+      <div class="section-heading"><h2 data-i18n="allNews">সর্বশেষ খবর</h2><span class="section-line"></span></div>
+      <div id="newsGrid" class="news-grid"></div>
+      <p id="emptyState" class="empty hidden" data-i18n="noResults">কোনো সংবাদ পাওয়া যায়নি।</p>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">দে</span><span><strong>দেশবার্তা <b>২৪</b></strong><small>DESHBARTA 24</small></span></a>
+    <p data-i18n="footerText">দেশবার্তা ২৪ — সত্যের সন্ধানে, সংবাদের সঙ্গে।</p>
+    <small>© <span id="year"></span> Deshbarta 24</small>
+  </div></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
