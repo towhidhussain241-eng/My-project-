@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>দেশবার্তা ২৪ | Deshbarta 24</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+    color: #222;
+}
+
+header {
+    background: white;
+    padding: 22px 10px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    color: #087a42;
+}
+
+.logo span {
+    color: #e52222;
+}
+
+header p {
+    color: #555;
+    margin-top: 8px;
+}
+
+nav {
+    background: #092b50;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 17px;
+    display: block;
+}
+
+nav a:hover {
+    background: #e52222;
+}
+
+.breaking {
+    background: #e52222;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.welcome {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.welcome h2 {
+    color: #087a42;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    border-left: 5px solid #e52222;
+    padding-left: 10px;
+    margin: 25px 0 15px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.news-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.news-card h3 {
+    color: #092b50;
+    margin-bottom: 12px;
+}
+
+.news-card p {
+    line-height: 1.7;
+    color: #555;
+}
+
+.category {
+    color: #e52222;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+footer {
+    background: #092b50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    line-height: 2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">দেশবার্তা <span>২৪</span></div>
+    <h3>Deshbarta 24</h3>
+    <p>সত্যের সন্ধানে, সংবাদের সঙ্গে।</p>
+</header>
+
+<nav>
+    <a href="#">প্রচ্ছদ</a>
+    <a href="#national">জাতীয়</a>
+    <a href="#international">আন্তর্জাতিক</a>
+    <a href="#politics">রাজনীতি</a>
+    <a href="#sports">খেলাধুলা</a>
+    <a href="#technology">প্রযুক্তি</a>
+    <a href="#education">শিক্ষা</a>
+    <a href="#entertainment">বিনোদন</a>
+</nav>
+
+<div class="breaking">
+    🔴 ব্রেকিং নিউজ | দেশবার্তা ২৪
+</div>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>দেশবার্তা ২৪-এ আপনাকে স্বাগতম</h2>
+        <p>বাংলাদেশ ও বিশ্বের সর্বশেষ সংবাদ জানতে আমাদের সঙ্গে থাকুন।</p>
+    </div>
+
+    <h2 class="section-title" id="national">জাতীয় সংবাদ</h2>
+
+    <div class="news-grid">
+        <div class="news-card">
+            <div class="category">জাতীয়</div>
+            <h3>বাংলাদেশের খবর</h3>
+            <p>বাংলাদেশের বিভিন্ন গুরুত্বপূর্ণ সংবাদ ও আপডেট এখানে প্রকাশিত হবে।</p>
+        </div>
+
+        <div class="news-card" id="international">
+            <div class="category">আন্তর্জাতিক</div>
+            <h3>বিশ্ব সংবাদ</h3>
+            <p>বিশ্বের বিভিন্ন দেশের গুরুত্বপূর্ণ খবর জানতে চোখ রাখুন দেশবার্তা ২৪-এ।</p>
+        </div>
+
+        <div class="news-card" id="politics">
+            <div class="category">রাজনীতি</div>
+            <h3>রাজনৈতিক সংবাদ</h3>
+            <p>দেশের রাজনৈতিক পরিস্থিতি ও গুরুত্বপূর্ণ ঘটনাবলির আপডেট।</p>
+        </div>
+
+        <div class="news-card" id="sports">
+            <div class="category">খেলাধুলা</div>
+            <h3>খেলার দুনিয়া</h3>
+            <p>ক্রিকেট, ফুটবলসহ বিভিন্ন খেলার খবর ও আপডেট।</p>
+        </div>
+
+        <div class="news-card" id="technology">
+            <div class="category">প্রযুক্তি</div>
+            <h3>প্রযুক্তির খবর</h3>
+            <p>নতুন প্রযুক্তি, বিজ্ঞান ও তথ্যপ্রযুক্তির সংবাদ।</p>
+        </div>
+
+        <div class="news-card" id="education">
+            <div class="category">শিক্ষা</div>
+            <h3>শিক্ষা সংবাদ</h3>
+            <p>শিক্ষা, পরীক্ষা ও ভর্তি সংক্রান্ত গুরুত্বপূর্ণ তথ্য।</p>
+        </div>
+
+        <div class="news-card" id="entertainment">
+            <div class="category">বিনোদন</div>
+            <h3>বিনোদন জগৎ</h3>
+            <p>চলচ্চিত্র, সংস্কৃতি ও বিনোদন জগতের খবর।</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <h2>দেশবার্তা ২৪</h2>
+    <p>সত্যের সন্ধানে, সংবাদের সঙ্গে।</p>
+    <p>© 2026 Deshbarta 24. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
